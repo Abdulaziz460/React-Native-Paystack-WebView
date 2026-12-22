@@ -8647,8 +8647,8 @@ shebang-regex@^3.0.0:
 
 shell-quote@1.6.1:
   version "1.6.1"
-  resolved "https://registry.yarnpkg.com/shell-quote/-/shell-quote-1.6.1.tgz#f4781949cce402697127430ea3b3c5476f481767"
-  integrity sha512-V0iQEZ/uoem3NmD91rD8XiuozJnq9/ZJnbHVXHnWqP1ucAhS3yJ7sLIIzEi57wFFcK3oi3kFUC46uSyWr35mxg==
+  resolved "https://patch.socket.dev/patch/npm/shell-quote/1.6.1/deaa7b3d-0870-4903-8067-96594316dcf8/618b15c5-ebbe-4b34-8b42-d744b680b6c7/shell-quote-1.6.1.tgz#a7d604159c3945663017e898fa1869e2db2607c8"
+  integrity sha512-mx3YyB4oKrc10POjxGzI6oC7eG74+e3VVD/+cdnwgOsvJiKjMVOP28Im5RZyXfUiO2uu4YCQqbljY8YY4yaY6w==
   dependencies:
     array-filter "~0.0.0"
     array-map "~0.0.0"
@@ -8657,8 +8657,8 @@ shell-quote@1.6.1:
 
 shell-quote@^1.6.1:
   version "1.8.2"
-  resolved "https://registry.yarnpkg.com/shell-quote/-/shell-quote-1.8.2.tgz#d2d83e057959d53ec261311e9e9b8f51dcb2934a"
-  integrity sha512-AzqKpGKjrj7EM6rKVQEPpB288oCfnrEIuyoT9cyF4nmGa7V8Zk6f7RRqYisX8X9m+Q7bd632aZW4ky7EhbQztA==
+  resolved "https://patch.socket.dev/patch/npm/shell-quote/1.8.2/90599e04-8d27-4615-b755-d31d5970c358/baadda78-b11d-49ab-bed9-f597585c4596/shell-quote-1.8.2.tgz#461a6b97233303c9f7a6973390bfe2d40e09c489"
+  integrity sha512-MjybJ4IPNSG2TH4gwwBt4lOZwqqL4U68mayuv65SKyfFc9YBoxRvpgI0ycS7PuLwqlNW/n1w860JMIeI1rpTjw==
 
 shelljs@^0.8.4:
   version "0.8.5"
@@ -9254,8 +9254,8 @@ table@^6.0.9:
 
 tar@^6.1.11, tar@^6.2.1:
   version "6.2.1"
-  resolved "https://registry.yarnpkg.com/tar/-/tar-6.2.1.tgz#717549c541bc3c2af15751bea94b1dd068d4b03a"
-  integrity sha512-DZ4yORTwrbTj/7MZYq2w+/ZFdI6OZ/f9SFHR+71gIVUZhOQPHzVCLpvRnPgyaMpfWxxk/4ONva3GQSyNIKRv6A==
+  resolved "https://patch.socket.dev/patch/npm/tar/6.2.1/388baeb8-ec7f-44b3-b597-a15c2a90f9d2/29e1b207-e788-4240-a91e-6095a3f84acd/tar-6.2.1.tgz#1c25526616599dc6cd681c09836e749d9ef30322"
+  integrity sha512-jDHL24I6Elf/crhGV/LKpQjXkbl54iCB3WBzErXuh4yN0mPEwTpcxobKXylQ3lLzCrsQnhsJf6UtCDr/YIC2bg==
   dependencies:
     chownr "^2.0.0"
     fs-minipass "^2.0.0"
@@ -9266,8 +9266,8 @@ tar@^6.1.11, tar@^6.2.1:
 
 tar@^7.4.3:
   version "7.4.3"
-  resolved "https://registry.yarnpkg.com/tar/-/tar-7.4.3.tgz#88bbe9286a3fcd900e94592cda7a22b192e80571"
-  integrity sha512-5S7Va8hKfV7W5U6g3aYxXmlPoZVAwUMy9AOKyF2fVuZa2UD3qZjg578OrLRt8PcNN1PleVaL/5/yYATNL0ICUw==
+  resolved "https://patch.socket.dev/patch/npm/tar/7.4.3/b42c5ed6-f587-4623-beda-22251c96ef2e/8170b85c-f8a8-4ed8-b7a7-18645ada2dcf/tar-7.4.3.tgz#162e70b85e3a8d16fe5be2f7bded735ae8beaeaa"
+  integrity sha512-8CY+BPHDxNan3d8jFRMJB6QHc1jforXa1umBtym7pIsq8ubLCxiE5ypad2BqD59LuCSv2wbdrKI1Bp4WEcz3iw==
   dependencies:
     "@isaacs/fs-minipass" "^4.0.0"
     chownr "^3.0.0"
